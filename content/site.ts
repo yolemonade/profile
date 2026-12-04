@@ -27,8 +27,8 @@ export const site = {
     },
   ] satisfies Loc[],
   links: {
-    github: "",
-    email: "",
+    github: "https://github.com/yolemonade",
+    email: "starsleepy04@gmail.com",
     linkedin: "",
   },
   /** public/ 아래에 이력서 PDF를 넣고 경로를 적어 주세요. 예: "/resume.pdf" */
